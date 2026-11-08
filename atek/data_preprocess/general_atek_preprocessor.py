@@ -13,8 +13,6 @@
 # limitations under the License.
 
 
-# pyre-strict
-
 import logging
 from typing import Optional
 

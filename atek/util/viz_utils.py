@@ -13,8 +13,6 @@
 # limitations under the License.
 
 
-# pyre-strict
-
 from typing import List, Tuple
 
 import numpy as np
