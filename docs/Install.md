@@ -35,11 +35,27 @@ The following steps will install ATEK with full dependencies, where you will be 
   cd ~/Documents/ATEK
   ```
 
-3. Install dependencies in Mamba. You can choose from the following flavors: `linux`, `mac`, and `aws`:
+3. Install dependencies in Mamba. Choose one flavor, `linux`, `mac` or `aws`, and run only its command:
+
+  Linux:
 
   ```bash
-  mamba env create -f envs/env_atek_linux[mac/aws].yml
+  mamba env create -f envs/env_atek_linux.yml
   ```
+
+  Mac:
+
+  ```bash
+  mamba env create -f envs/env_atek_mac.yml
+  ```
+
+  AWS:
+
+  ```bash
+  mamba env create -f envs/env_atek_aws.yml
+  ```
+
+  Each of these files creates the `atek_full` environment that step 4 activates.
 
 4. Install ATEK library from source code:
 
